@@ -1,4 +1,4 @@
-## # Members
+##Members
 Bryan Guerre
 Ben Carr
 Willburn 
