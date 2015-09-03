@@ -1,23 +1,23 @@
-# Members
+## # Members
 Bryan Guerre
 Ben Carr
 Willburn 
 
-# Project Idea
+## Project Idea
 Apartment / Roommate / Household manager system.
 
-# Project Name:
+## Project Name:
 In Progress...
 
-#Description
+##Description
 An Android App that helps roommates, housemates live together by giving them atl to balance all the random complications / complexities of living together. Helping them handle bills, chores, notifications, etc.
 
-#Goals
+##Goals
 1. Working android app with a database back end.
 2. App deployed onto the android market
 3. Revenue generation
 
-#Features
+##Features
 1. Cost Splitting
  - Bills (electricity, internet, gas, water)
  - Groceries
@@ -31,12 +31,12 @@ An Android App that helps roommates, housemates live together by giving them atl
 4. Car Sharing (Tracking / Scheduling)
 5. Quick time notification system (emergency ping notification to roommate)
 
-#Stretch Features / Goals
+##Stretch Features / Goals
 1. Payment integration, Paypal etc for giving each other $ ( or another similar system )
 2. facebook integration, sign in with FB, assist with profile making.
 3. authentication / security
 
-#Tasks
+##Tasks
 1. Set up a data base (SQL) - Willburn
 2. Design Android Interface - Bryan
 3. Code app-to-db connection / communication - Willburn
@@ -46,7 +46,7 @@ An Android App that helps roommates, housemates live together by giving them atl
 7. Android event handling / interface - Bryan
 8. more if needed...
 
-#Timeline / Milestones
+##Timeline / Milestones
 1. Sprint #1:
  - Database functional / organized / designed
  - Basic UI (alpha)
